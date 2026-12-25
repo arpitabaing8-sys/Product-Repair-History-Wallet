@@ -1,0 +1,11 @@
+Product Records Module
+
+This module stores product information.
+
+Product Details:
+1. Product Name
+2. Product Type
+3. Brand
+4. Purchase Date
+5. Warranty Details
+6. Repair History
